@@ -1,0 +1,42 @@
+#player {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-color: #228B22;
+    /* Green uniform for body */
+    border-radius: 5px;
+    z-index: 10;
+    box-shadow: /* Arms */
+    -15px 5px 0 0 #8B4513, /* Left arm */
+    15px 5px 0 0 #8B4513, /* Right arm */
+    /* Legs */
+    -5px 25px 0 0 #8B4513, /* Left leg */
+    5px 25px 0 0 #8B4513;
+    /* Right leg */
+}
+
+#player::before {
+    content: '';
+    position: absolute;
+    top: -15px;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+    background-color: #F5DEB3;
+    /* Flesh color for head */
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #000;
+    /* Black helmet outline */
+}
+
+#player::after {
+    content: '';
+    position: absolute;
+    top: 10px;
+    right: -25px;
+    width: 25px;
+    height: 5px;
+    background-color: #000;
+    /* Black gun */
+    border-radius: 2px;
+}

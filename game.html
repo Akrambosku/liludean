@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tembak-Tembak Sederhana</title>
+    <link rel="stylesheet" href="player.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: linear-gradient(to bottom, #ffffff, #e0f7ff);
+            font-family: Arial, sans-serif;
+            color: black;
+        }
+        
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #333;
+        }
+        
+        #score {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 24px;
+        }
+        
+        #health {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 24px;
+        }
+        
+        #stage {
+            position: absolute;
+            top: 40px;
+            left: 10px;
+            font-size: 24px;
+        }
+        
+        #instructions {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="score">Skor: 0</div>
+    <div id="health">Health: 100</div>
+    <div id="healthBar">
+        <div id="healthFill"></div>
+    </div>
+    <div id="stage">Stage: 1</div>
+    <div id="instructions">Gunakan WASD untuk gerak, klik mouse untuk tembak</div>
+    <canvas id="gameCanvas" width="800" height="450"></canvas>
+    <div id="player"></div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
